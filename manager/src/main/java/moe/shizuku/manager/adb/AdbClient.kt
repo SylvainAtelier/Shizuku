@@ -26,7 +26,12 @@ import javax.net.ssl.SSLSocket
 
 private const val TAG = "AdbClient"
 
-class AdbClient(private val host: String, private val port: Int, private val key: AdbKey) : Closeable {
+class AdbClient(
+    private val host: String,
+    private val port: Int,
+    private val key: AdbKey,
+    private val soTimeout: Int = 0
+) : Closeable {
 
     private lateinit var socket: Socket
     private lateinit var plainInputStream: DataInputStream
@@ -44,6 +49,7 @@ class AdbClient(private val host: String, private val port: Int, private val key
     fun connect() {
         socket = Socket(host, port)
         socket.tcpNoDelay = true
+        socket.soTimeout = soTimeout
         plainInputStream = DataInputStream(socket.getInputStream())
         plainOutputStream = DataOutputStream(socket.getOutputStream())
 

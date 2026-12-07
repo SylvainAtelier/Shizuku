@@ -84,6 +84,8 @@
     <string name="home_root_description_sui"><![CDATA[如果您正在使用 Magisk，可以尝试 %1$s。对于 root 用户，它将最终取代 Shizuku。注意，已有的应用需要一点点修改来使用 %2$s。]]></string>
     <string name="settings_start_on_boot_summary">对于已 root 设备，Shizuku 可以开机启动</string>
     <string name="settings_start_on_boot">开机启动（root）</string>
+    <string name="settings_watchdog">自动重启（adb）</string>
+    <string name="settings_watchdog_summary">通过 adb 启动时，adb 每次重启（例如执行“adb tcpip”或切换调试开关）都会使 Shizuku 停止。开启后将在后台自动重新启动，需要常驻通知，可能还需允许 Shizuku 后台运行</string>
     <string name="permission_warning_template"><![CDATA[要允许<b>%1$s</b>%2$s吗？]]></string>
     <string name="grant_dialog_button_allow_always">始终允许</string>
     <string name="grant_dialog_button_deny">拒绝</string>
@@ -105,6 +107,8 @@
     <string name="adb_pairing_tutorial_content_enter_pairing_code">在通知中输入代码来完成配对。</string>
     <string name="adb_pairing_tutorial_content_finish">返回到 Shizuku 并启动 Shizuku。</string>
     <string name="notification_channel_adb_pairing">无线调试配对</string>
+    <string name="notification_channel_watchdog">自动重启</string>
+    <string name="notification_watchdog_title">Shizuku 停止后将自动重新启动</string>
     <string name="notification_adb_pairing_input_paring_code">输入配对码</string>
     <string name="notification_adb_pairing_searching_for_service_title">正在搜索配对服务</string>
     <string name="notification_adb_pairing_service_found_title">已找到配对服务</string>
